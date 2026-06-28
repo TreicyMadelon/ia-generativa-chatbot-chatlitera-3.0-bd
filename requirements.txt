@@ -1,0 +1,9 @@
+# Dependencias do ChatLitera 2.0
+# Instale com: pip install -r requirements.txt
+
+# Biblioteca brasileira de similaridade de texto em PT-BR.
+# Combina TF-IDF, Levenshtein, fonetica PT-BR e extracao de entidades.
+text-similarity-br==0.8.1
+
+# Manipulacao do banco de dados CSV estruturado (feiras_festivais_literarios.csv)
+pandas>=1.5.0
