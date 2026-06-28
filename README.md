@@ -3,6 +3,29 @@
 Chatbot especializado em feiras literarias brasileiras.
 Roda 100% localmente, sem conexao com APIs externas.
 
+## Descrição
+
+O **ChatLitera** é um chatbot que responde perguntas sobre as principais feiras literárias do Brasil — como datas, locais, programação, ingressos e autores participantes — usando apenas dos arquivos CSV e text-similarity-br 0.8.1.
+
+---
+
+## Feiras Cobertas
+
+| Feira | Cidade | Período |
+|-------|--------|---------|
+| Bienal Internacional do Livro de SP | São Paulo (SP) | Julho |
+| Bienal do Rio de Janeiro | Rio de Janeiro (RJ) | Setembro |
+| FLIP – Festa Literária Internacional de Paraty | Paraty (RJ) | Julho/Agosto |
+| FLIC – Festa Literária de Belo Horizonte | Belo Horizonte (MG) | Junho |
+| Festa Literária de Porto Alegre | Porto Alegre (RS) | Novembro |
+| Feira do Livro de Porto Alegre | Porto Alegre (RS) | Out./Nov. |
+| FLOR – Feira Literária do Orgulho e Resistência | São Paulo (SP) | Junho |
+| Bienal do Livro Bahia | Salvador (BA) | Outubro |
+| Bienal Internacional do Livro de Pernambuco | Recife (PE) | Outubro |
+| Feira do Livro da Unesp | São Paulo (SP) | Outubro |
+| Flipoços – Festa Literária de Poços de Caldas | Poços de Caldas (MG) | Agosto |
+| Festival Literário Catarinense | Florianópolis (SC) | Setembro |
+
 ---
 
 ## Medidas de Similaridade e Combinacao de Modelos
