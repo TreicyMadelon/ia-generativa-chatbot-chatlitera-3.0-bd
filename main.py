@@ -1,6 +1,6 @@
 # main.py
 """
-Ponto de entrada do ChatLitera 2.0.
+Ponto de entrada do ChatLitera 3.0.
 
 Uso:
     python main.py
@@ -58,7 +58,7 @@ def exibir_boas_vindas():
     """Exibe o cabecalho de boas-vindas do ChatLitera."""
     print()
     print("=" * 62)
-    print("  ChatLitera 2.0")
+    print("  ChatLitera 3.0 com bd")
     print("  Seu guia sobre feiras literarias brasileiras")
     print("=" * 62)
     print()
